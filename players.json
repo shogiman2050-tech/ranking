@@ -148,6 +148,14 @@
       ],
       "confirmed": true,
       "confirmation": "2026-11-26 ユーザー確認（Serenity から走地性へ改名、同一人物）"
+    },
+    {
+      "canonical": "きょうご",
+      "names": [
+        "花守夏歩ファン"
+      ],
+      "confirmed": true,
+      "confirmation": "2026-11-29 ユーザー確認（花守夏歩ファンはきょうごと同一人物。表示はきょうごに統一）"
     }
   ],
   "record_identities": {},
